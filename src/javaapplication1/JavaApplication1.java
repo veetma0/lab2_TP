@@ -43,9 +43,9 @@ public class JavaApplication1 {
         Query grQuery = s.createQuery("from Gruppyi g where g.nazvanie = :name");
         grQuery.setParameter("name", "It-1");
         List<Gruppyi> l= grQuery.list();
-         for (Gruppyi g : l) {
+        for (Gruppyi g : l) {
             System.out.println(g.getStatus());
-            
+
             s.saveOrUpdate(g);
         }
         s.close();
